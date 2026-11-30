@@ -47,7 +47,7 @@ rss_icon: true
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
 max_width: 800px
@@ -84,7 +84,7 @@ dblp_url: https://dblp.org/pid/64/5630.html # your DBLP profile url
 stackoverflow_id: #your stackoverflow id
 
 contact_note: >
-  Free feel to reach out to me via email.
+  Feel free to reach out to me via email.
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -134,7 +134,7 @@ collections:
     output: true
     permalink: /projects/:path/
 
-news_scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+news_scrollable: false # adds a vertical scroll bar if there are more than 3 news items
 news_limit: 5 # leave blank to include all the news in the `_news` folder
 
 # -----------------------------------------------------------------------------
