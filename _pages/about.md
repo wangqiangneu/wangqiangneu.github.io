@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: <b>Algorithm Expert</b> @ <a href='http://www.aicubes.cn/api/public/aiInstitute.html'>RoyalFlush AI</a> 
- • <b>Previously:</b> <a href='https://damo.alibaba.com/'>Alibaba DAMO Academic</a> 
+ • <b>Previously:</b> <a href='https://damo.alibaba.com/'>Alibaba DAMO Academy</a> 
 
 profile:
   align: right
@@ -21,6 +21,6 @@ social: true  # includes social icons at the bottom of the page
 
 Hey, thanks for stopping by! 
 
-Hi, I am Qiang Wang, an Algorithm Expert at [RoyalFlush AI](http://www.aicubes.cn/api/public/aiInstitute.html). My research interests are mainly in **machine translation** and **deep learning**.
+Hi, I am Qiang Wang, an Algorithm Expert at [RoyalFlush AI](http://www.aicubes.cn/api/public/aiInstitute.html). My research interests are mainly in **machine translation**, **large language models**, **agents**, and **long-form generation**.
 
-Before joining RoyalFlush, I worked as Senior Algorithm Engineer at Alibaba DAMO Academic. I completed my PhD from [Natural Language Processing Laboratory at Northeastern University](https://www.nlplab.com/), where I was co-advised by Prof. [Jingbo Zhu](https://www.nlplab.com/members/zhujingbo.html) and Prof. [Tong Xiao](https://www.nlplab.com/members/xiaotong.html). 
+Before joining RoyalFlush, I worked as Senior Algorithm Engineer at Alibaba DAMO Academy. I completed my PhD from [Natural Language Processing Laboratory at Northeastern University](https://www.nlplab.com/), where I was co-advised by Prof. [Jingbo Zhu](https://www.nlplab.com/members/zhujingbo.html) and Prof. [Tong Xiao](https://www.nlplab.com/members/xiaotong.html). 

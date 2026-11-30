@@ -6,7 +6,8 @@
     - name: Contact
       value: wangqiangneu [at] gmail [dot] com
     - name: Research Interests
-      value: Machine Translation, Natural Langauge Processing, Deep Learning
+      value: Machine Translation, Large Language Models, Agents, Long-Form Generation
+    - name: Languages
       value: English, Chinese
 
 - title: Education
